@@ -1,0 +1,2 @@
+GYM TRACK — v1
+Abrí index.html en un navegador para probar. Para instalar en iPhone, publicá el contenido de esta carpeta en un hosting HTTPS estático (por ejemplo GitHub Pages o Netlify). Abrí la URL en Safari, Compartir > Agregar a inicio. La primera visita requiere internet; luego el service worker permite uso offline. Los datos se guardan localmente, no se sincronizan entre dispositivos. Exportá copias JSON regularmente. El cronómetro funciona mientras la app está abierta; no garantiza avisos en segundo plano. Las rutinas iniciales son ejemplos editables.
